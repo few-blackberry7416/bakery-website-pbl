@@ -1,0 +1,212 @@
+/* Basic CSS for Sweet Crumb Bakery */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fff8f0;
+  color: #3d2922;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #7b3f2a;
+  color: white;
+  text-align: center;
+  padding: 28px 15px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+header p {
+  margin: 8px 0 0;
+}
+
+nav {
+  background-color: #f0d5bd;
+  text-align: center;
+  padding: 12px;
+}
+
+nav a {
+  display: inline-block;
+  color: #4b2b20;
+  text-decoration: none;
+  padding: 9px 16px;
+  margin: 3px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+nav a:hover,
+nav a.active {
+  background-color: #7b3f2a;
+  color: white;
+}
+
+main {
+  max-width: 1000px;
+  margin: 25px auto;
+  padding: 0 18px;
+}
+
+section {
+  background-color: #fffdf9;
+  padding: 25px;
+  margin-bottom: 22px;
+  border: 1px solid #ead7c5;
+  border-radius: 8px;
+}
+
+h2 {
+  color: #7b3f2a;
+  border-bottom: 2px solid #e8c7a8;
+  padding-bottom: 8px;
+}
+
+h3 {
+  color: #8b5137;
+}
+
+.hero {
+  text-align: center;
+  padding: 45px 25px;
+  background-color: #f8e6d5;
+}
+
+.button {
+  display: inline-block;
+  background-color: #7b3f2a;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  margin-top: 12px;
+  border-radius: 5px;
+}
+
+.button:hover {
+  background-color: #542b1d;
+}
+
+.cards {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 200px;
+  background-color: #fff4e8;
+  padding: 18px;
+  text-align: center;
+  border: 1px solid #e8c7a8;
+  border-radius: 7px;
+}
+
+.food-icon {
+  font-size: 42px;
+}
+
+.content {
+  min-height: 350px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0 25px;
+}
+
+th,
+td {
+  border: 1px solid #c9a88d;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #7b3f2a;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #fff1e3;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.gallery figure {
+  flex: 1;
+  min-width: 220px;
+  margin: 0;
+  background-color: #fff4e8;
+  border: 1px solid #e8c7a8;
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+.gallery img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+}
+
+.gallery figcaption {
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+}
+
+.contact-box {
+  background-color: #fff4e8;
+  padding: 15px 22px;
+  border-left: 4px solid #7b3f2a;
+}
+
+.note {
+  font-size: 14px;
+  color: #73594a;
+}
+
+footer {
+  background-color: #7b3f2a;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/* Simple mobile-friendly layout */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 26px;
+  }
+
+  nav a {
+    padding: 8px 10px;
+  }
+
+  section {
+    padding: 18px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+
+  th,
+  td {
+    padding: 7px;
+  }
+}
