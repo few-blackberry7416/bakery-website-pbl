@@ -1,38 +1,47 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Contact - Sweet Crumb Bakery</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Sweet Crumb Bakery</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
+    <header>
+        <h1>Sweet Crumb Bakery</h1>
+        <p>Freshly baked happiness, every day!</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
 
-<header>
-    <h1>Sweet Crumb Bakery</h1>
-    <p>Freshly baked cakes, pastries, breads and cookies</p>
-</header>
+    <main>
+        <h2>Contact Us</h2>
+        <p>Email: sweetcrumb@example.com</p>
+        <p>Phone: 9876543210</p>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="contact.html">Contact</a>
-</nav>
+        <h3>Send Us a Message</h3>
+        <form onsubmit="return validateForm()">
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
 
-<section>
-    <h2>Contact Us</h2>
-    <img class="hero-img" src="https://as2.ftcdn.net/jpg/01/36/69/33/1000_F_136693348_pDcvnKJLhhd1S7boRy5ifyn5DZ9uJJpy.jpg" alt="Visit Sweet Crumb Bakery">
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
 
-    <p>Email: sweetcrumb@example.com</p>
-    <p>Phone: 9876543210</p>
-    <p>Address: Greater Noida, Uttar Pradesh</p>
+            <label for="message">Message:</label>
+            <textarea id="message" required></textarea>
 
-    <h3>Business Hours</h3>
-    <p>Monday - Saturday: 9 AM - 8 PM</p>
-    <p>Sunday: 10 AM - 6 PM</p>
-</section>
+            <button type="submit">Submit</button>
+        </form>
 
-<footer>
-    <p>Sweet Crumb Bakery | 2026</p>
-</footer>
+        <p id="formMessage"></p>
+    </main>
 
+    <footer>
+        <p>&copy; 2026 Sweet Crumb Bakery</p>
+    </footer>
 </body>
 </html>

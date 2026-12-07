@@ -1,92 +1,91 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Sweet Crumb Bakery</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Crumb Bakery | Home</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
+    <header>
+        <h1>Sweet Crumb Bakery</h1>
+        <p>Freshly baked happiness, every day!</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
 
-<header>
-    <h1>Sweet Crumb Bakery</h1>
-    <p>Freshly baked cakes, pastries, breads and cookies</p>
-</header>
+    <section class="hero">
+        <div>
+            <h2>Welcome to Sweet Crumb Bakery</h2>
+            <p>Delicious cakes, cookies and pastries made with love.</p>
+            <a class="button" href="#products">Explore Our Treats</a>
+        </div>
+    </section>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="contact.html">Contact</a>
-</nav>
+    <main>
+        <h2 id="products">Our Delicious Products</h2>
 
-<section>
-    <h2>Welcome to Sweet Crumb Bakery</h2>
-    <img class="hero-img" src="https://as2.ftcdn.net/jpg/01/36/69/33/1000_F_136693348_pDcvnKJLhhd1S7boRy5ifyn5DZ9uJJpy.jpg" alt="Fresh bakery goods">
-    <p>We bake every morning using simple ingredients
-    and traditional recipes.</p>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80" alt="Chocolate cake">
+                <h3>Chocolate Cake</h3>
+                <p>Rich and creamy chocolate cake.</p>
+                <strong>₹500</strong>
+            </div>
 
-    <h3>Our Favourite Products</h3>
-    <ol>
-        <li>Chocolate Truffle Cake</li>
-        <li>Butter Croissant</li>
-        <li>Oatmeal Raisin Cookies</li>
-    </ol>
-</section>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=600&q=80" alt="Cupcakes">
+                <h3>Vanilla Cupcakes</h3>
+                <p>Soft cupcakes with sweet frosting.</p>
+                <strong>₹120</strong>
+            </div>
 
-<section>
-    <h2>Our Products</h2>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=600&q=80" alt="Cookies">
+                <h3>Chocolate Cookies</h3>
+                <p>Crunchy cookies with chocolate chips.</p>
+                <strong>₹150</strong>
+            </div>
 
-    <table>
-        <tr>
-            <th>Product</th>
-            <th>Description</th>
-            <th>Price</th>
-        </tr>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80" alt="Fresh bread">
+                <h3>Fresh Bread</h3>
+                <p>Freshly baked bread for every day.</p>
+                <strong>₹80</strong>
+            </div>
 
-        <tr>
-            <td>Cake</td>
-            <td>Fresh chocolate cake</td>
-            <td>₹500</td>
-        </tr>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=600&q=80" alt="Muffins">
+                <h3>Blueberry Muffins</h3>
+                <p>Soft muffins filled with blueberries.</p>
+                <strong>₹100</strong>
+            </div>
 
-        <tr>
-            <td>Pastry</td>
-            <td>Delicious cream pastry</td>
-            <td>₹80</td>
-        </tr>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80" alt="Pastries">
+                <h3>Fresh Pastries</h3>
+                <p>Light, flaky and delicious pastries.</p>
+                <strong>₹90</strong>
+            </div>
+        </div>
 
-        <tr>
-            <td>Bread</td>
-            <td>Freshly baked bread</td>
-            <td>₹50</td>
-        </tr>
+        <button onclick="showMessage()">Click Here</button>
+        <p id="homeMessage"></p>
 
-        <tr>
-            <td>Cookies</td>
-            <td>Crunchy cookies</td>
-            <td>₹120</td>
-        </tr>
-    </table>
-</section>
+        <h2>Bakery Gallery</h2>
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?auto=format&fit=crop&w=600&q=80" alt="Bakery treats">
+            <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=600&q=80" alt="Sweet dessert">
+            <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=600&q=80" alt="Bakery products">
+        </div>
+    </main>
 
-<section>
-    <h2>Our Gallery</h2>
-    <p>Explore our freshly baked products.</p>
-    <ul>
-        <li>Cakes</li>
-        <li>Pastries</li>
-        <li>Breads</li>
-        <li>Cookies</li>
-    </ul>
-    <div class="gallery">
-    <img src="https://www.cakespot.in/public/uploads/product/1761382006-product-570.jpeg" alt="Cakes">
-    <img src="https://store.atulbakery.com/cdn/shop/files/BlackForestPastry.png?v=1786166823&width=823" alt="Pastries">
-    <img src="https://www.tasteofhome.com/wp-content/uploads/2018/01/Mom-s-Italian-Bread_EXPS_TOHcom24_41847_P2_MD_04_19_2b.jpg?fit=750%2C750" alt="Breads">
-    <img src="https://www.allrecipes.com/thmb/h9AFY858C6zaQKws3d02KKzgZ_k=/0x512/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/ALR-10745-no-bake-cookies-iii-VAT-4x3-e2876dfa04f743dabc529f237819cd6c.jpg" alt="Cookies">
-</div>
-</section>
-
-<footer>
-    <p>Sweet Crumb Bakery | 2026</p>
-</footer>
-
+    <footer>
+        <p>&copy; 2026 Sweet Crumb Bakery</p>
+    </footer>
 </body>
 </html>
